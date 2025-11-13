@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Image Editor",
+  "description": "An application that allows users to edit images using text prompts powered by Gemini 2.5 Flash Image. Users can upload a product photo, type instructions like 'remove the background' or 'add a retro filter', and get a professionally cleaned-up image.",
+  "requestFramePermissions": []
+}
